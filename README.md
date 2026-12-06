@@ -14,3 +14,19 @@ Predict Students' Dropout and Academic Success — UCI Machine Learning Reposito
 ## Outils
 
 Python, pandas, scikit-learn, matplotlib et seaborn.
+
+## Analyse exploratoire des données
+
+Notebook : `01_analyse_exploratoire.ipynb`
+
+- Présentation de la base de données (4 424 étudiants et 37 variables).
+- Identification des variables qualitatives et quantitatives.
+- Analyse des statistiques descriptives.
+- Vérification des valeurs manquantes, des doublons et des valeurs atypiques.
+- Analyse de la répartition de la variable cible.
+- Sélection de 33 variables explicatives et exclusion des variables macroéconomiques.
+- Regroupement de certaines modalités qualitatives.
+- Analyse graphique des relations entre les variables explicatives et l'abandon universitaire.
+- Réalisation d'une matrice de corrélation de Pearson sur les 15 variables quantitatives.
+
+Les premières observations mettent en évidence des associations importantes entre l'abandon universitaire, la situation financière et les résultats académiques des étudiants.
