@@ -30,3 +30,8 @@ Notebook : `01_analyse_exploratoire.ipynb`
 - Réalisation d'une matrice de corrélation de Pearson sur les 15 variables quantitatives.
 
 Les premières observations mettent en évidence des associations importantes entre l'abandon universitaire, la situation financière et les résultats académiques des étudiants.
+
+### Prétraitement des données
+- Séparation stratifiée des données : 80 % entraînement et 20 % test.
+- Standardisation des variables quantitatives et encodage des variables qualitatives.
+- Construction et vérification du pipeline de prétraitement (19 à 81 colonnes).
