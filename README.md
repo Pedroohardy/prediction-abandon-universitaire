@@ -15,7 +15,7 @@ Predict Students' Dropout and Academic Success — UCI Machine Learning Reposito
 
 Python, pandas, scikit-learn, matplotlib et seaborn.
 
-### Analyse exploratoire des données
+## Analyse exploratoire des données
 
 Notebook : `01_analyse_exploratoire.ipynb`
 
@@ -59,3 +59,15 @@ Cette étape permet de préparer les données tout en conservant les principales
 Le pipeline de prétraitement sera directement intégré aux modèles de classification afin d'appliquer les transformations lors de la validation croisée et d'éviter les fuites de données liées au prétraitement.
 
 Les données sont désormais prêtes pour l'entraînement, la comparaison et l'optimisation des modèles de Machine Learning.
+
+## Centralisation du prétraitement
+
+Fichier : `pretraitement.py`
+
+- Centralisation des fonctions de chargement et de sélection des données.
+- Regroupement des modalités qualitatives.
+- Séparation stratifiée des données d'entraînement et de test.
+- Construction du pipeline de prétraitement.
+- Réutilisation des fonctions dans les notebooks de modélisation et d'évaluation.
+
+Ce fichier permet d'éviter la répétition du code, de faciliter la maintenance du projet et de garantir un prétraitement identique dans les différents notebooks.
