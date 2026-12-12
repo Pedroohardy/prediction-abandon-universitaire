@@ -34,7 +34,28 @@ Les premières observations mettent en évidence des associations entre l'abando
 
 Cette analyse permet d'orienter les choix de prétraitement et de sélection des variables en fonction de notre objectif de prédiction dès l'inscription.
 
-### Prétraitement des données
-- Séparation stratifiée des données : 80 % entraînement et 20 % test.
-- Standardisation des variables quantitatives et encodage des variables qualitatives.
-- Construction et vérification du pipeline de prétraitement (19 à 81 colonnes).
+## Prétraitement des données
+
+Notebook : `02_pretraitement.ipynb`
+
+- Définition de la variable cible binaire : abandon (1) et réussite universitaire (0).
+- Exclusion des étudiants encore inscrits, soit un échantillon final de 3 630 étudiants.
+- Choix d'une prédiction du risque d'abandon dès l'inscription à l'université.
+- Exclusion des variables non pertinentes ou non disponibles au moment de la prédiction.
+- Sélection de 19 variables explicatives : 16 qualitatives et 3 quantitatives.
+- Nettoyage des noms de colonnes.
+- Regroupement des modalités qualitatives afin de simplifier leur encodage, avec une réduction de 213 à 78 modalités (63,4 %).
+- Conservation des catégories inconnues et vérification de l'absence de nouvelles valeurs manquantes.
+- Séparation de la variable cible et des variables explicatives.
+- Séparation stratifiée des données : 80 % pour l'entraînement (2 904 étudiants) et 20 % pour le test (726 étudiants).
+- Vérification de la répartition des classes dans les deux échantillons.
+- Standardisation des variables quantitatives avec StandardScaler.
+- Encodage des variables qualitatives avec OneHotEncoder.
+- Construction du pipeline de prétraitement avec ColumnTransformer.
+- Vérification du fonctionnement du prétraitement sur les données d'entraînement, avec un passage de 19 à 81 colonnes après transformation.
+
+Cette étape permet de préparer les données tout en conservant les principales informations sur les étudiants.
+
+Le pipeline de prétraitement sera directement intégré aux modèles de classification afin d'appliquer les transformations lors de la validation croisée et d'éviter les fuites de données liées au prétraitement.
+
+Les données sont désormais prêtes pour l'entraînement, la comparaison et l'optimisation des modèles de Machine Learning.
