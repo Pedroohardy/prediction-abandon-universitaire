@@ -121,3 +121,38 @@ La régression logistique L2 permet d'identifier 212 des 284 étudiants ayant r�
 Les différentes méthodes d'interprétation mettent notamment en évidence l'importance de la bourse, de l'endettement, de l'âge, du genre et de la filière universitaire. L'analyse économétrique complète ces résultats en identifiant 10 variables statistiquement significatives parmi les 18 étudiées.
 
 Notre étude montre qu'il est possible d'identifier une partie importante des étudiants à risque dès l'inscription. Après des vérifications supplémentaires, ces résultats pourraient aider les établissements universitaires à mettre en place un accompagnement adapté.
+
+## Installation et exécution du projet
+
+Le projet a été réalisé avec Python dans un environnement virtuel.
+
+Pour reproduire notre travail, il est nécessaire de créer un environnement virtuel et d'installer les bibliothèques indiquées dans le fichier `requirements.txt`.
+
+Création de l'environnement virtuel :
+
+```bash
+python -m venv .venv
+```
+
+Activation de l'environnement sous Windows :
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Installation des bibliothèques :
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Les notebooks doivent ensuite être exécutés dans l'ordre suivant :
+
+1. `01_analyse_exploratoire.ipynb`
+2. `02_pretraitement.ipynb`
+3. `03_modelisation.ipynb`
+4. `04_evaluation_interpretation.ipynb`
+
+Le fichier `pretraitement.py` contient les fonctions utilisées pour préparer les données et garantir la cohérence du prétraitement entre les notebooks.
+
+Les modèles entraînés sont sauvegardés dans le dossier `modeles/` afin de pouvoir les réutiliser lors de l'évaluation finale.
