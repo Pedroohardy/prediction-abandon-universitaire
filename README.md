@@ -95,3 +95,29 @@ Après optimisation, le SVM présente le meilleur F1-score moyen (0,7052), tandi
 La pénalisation L1 permet de ramener 25,93 % des coefficients à zéro tout en conservant des performances proches de celles de la régression logistique L2.
 
 Les modèles retenus seront évalués sur les données de test dans le prochain notebook, puis interprétés afin de mieux comprendre les caractéristiques associées au risque d'abandon universitaire.
+
+## Évaluation et interprétation des modèles
+
+Notebook : `04_evaluation_interpretation.ipynb`
+
+- Chargement des modèles retenus lors de la modélisation.
+- Évaluation des performances sur les données de test.
+- Comparaison des résultats obtenus en validation croisée et sur les données de test.
+- Analyse des erreurs de prédiction à l'aide des matrices de confusion.
+- Comparaison des courbes ROC et des scores AUC-ROC.
+- Interprétation des coefficients de la régression logistique L2.
+- Analyse économétrique complémentaire avec Statsmodels.
+- Étude de la significativité individuelle et conjointe des coefficients.
+- Analyse de l'importance des variables avec la Random Forest.
+- Analyse de l'importance des variables par permutation.
+- Interprétation globale et individuelle des prédictions avec la méthode SHAP.
+- Présentation des limites et des pistes d'amélioration.
+- Conclusion générale et réponse à la problématique.
+
+Sur les données de test, la régression logistique L2 obtient le meilleur F1-score (0,6806), tandis que le SVM présente la meilleure AUC-ROC (0,8104).
+
+La régression logistique L2 permet d'identifier 212 des 284 étudiants ayant réellement abandonné leurs études, soit 74,65 %.
+
+Les différentes méthodes d'interprétation mettent notamment en évidence l'importance de la bourse, de l'endettement, de l'âge, du genre et de la filière universitaire. L'analyse économétrique complète ces résultats en identifiant 10 variables statistiquement significatives parmi les 18 étudiées.
+
+Notre étude montre qu'il est possible d'identifier une partie importante des étudiants à risque dès l'inscription. Après des vérifications supplémentaires, ces résultats pourraient aider les établissements universitaires à mettre en place un accompagnement adapté.
