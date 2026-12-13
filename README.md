@@ -71,3 +71,27 @@ Fichier : `pretraitement.py`
 - Réutilisation des fonctions dans les notebooks de modélisation et d'évaluation.
 
 Ce fichier permet d'éviter la répétition du code, de faciliter la maintenance du projet et de garantir un prétraitement identique dans les différents notebooks.
+
+## Modélisation du risque d'abandon universitaire
+
+Notebook : `03_modelisation.ipynb`
+
+- Mise en place d'une validation croisée stratifiée à cinq plis.
+- Choix des métriques d'évaluation : accuracy, précision, rappel, F1-score et ROC-AUC.
+- Sélection du F1-score comme principal critère de comparaison.
+- Construction d'un modèle de référence et de sept modèles de classification : régression logistique, KNN, SVM, arbre de décision, Random Forest, Gradient Boosting et réseau de neurones.
+- Comparaison des performances initiales des modèles.
+- Optimisation des hyperparamètres avec GridSearchCV.
+- Prise en compte du déséquilibre des classes par la pondération.
+- Analyse du surapprentissage et de la stabilité des modèles.
+- Comparaison des performances avant et après optimisation.
+- Sélection des caractéristiques par pénalisation L1, avec 21 coefficients sur 81 ramenés à zéro.
+- Comparaison des régressions logistiques avec pénalisation L1 et L2.
+- Sélection de quatre modèles prédictifs : SVM, régression logistique L2, régression logistique L1 et Random Forest.
+- Sauvegarde des modèles retenus et du modèle de référence avec Joblib.
+
+Après optimisation, le SVM présente le meilleur F1-score moyen (0,7052), tandis que le Random Forest obtient le meilleur rappel (0,7441).
+
+La pénalisation L1 permet de ramener 25,93 % des coefficients à zéro tout en conservant des performances proches de celles de la régression logistique L2.
+
+Les modèles retenus seront évalués sur les données de test dans le prochain notebook, puis interprétés afin de mieux comprendre les caractéristiques associées au risque d'abandon universitaire.
