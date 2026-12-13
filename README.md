@@ -156,3 +156,17 @@ Les notebooks doivent ensuite être exécutés dans l'ordre suivant :
 Le fichier `pretraitement.py` contient les fonctions utilisées pour préparer les données et garantir la cohérence du prétraitement entre les notebooks.
 
 Les modèles entraînés sont sauvegardés dans le dossier `modeles/` afin de pouvoir les réutiliser lors de l'évaluation finale.
+
+## Utilisation de l'intelligence artificielle
+
+Dans le cadre de ce projet, nous avons utilisé ChatGPT comme outil d'accompagnement pour :
+
+- Comprendre les méthodes statistiques et les modèles de Machine Learning.
+- Aider à la rédaction, à la correction et à l'amélioration du code Python.
+- Identifier et résoudre certaines erreurs rencontrées lors de la programmation.
+- Comprendre et interpréter les résultats obtenus.
+- Améliorer la rédaction des commentaires, des analyses et de la documentation.
+
+Les réponses et les propositions de l'intelligence artificielle ont été discutées, adaptées et vérifiées au cours du projet.
+
+Les choix méthodologiques, l'exécution du code et la validation des résultats restent sous notre responsabilité.
